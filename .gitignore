@@ -1,0 +1,25 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Manim render output and generated assets
+media/
+*.mp4
+*.mov
+*.avi
+*.webm
+*.gif
+*.png
+*.svg
+*.log
+
+# Editor and OS metadata
+.DS_Store
+.vscode/
+.idea/
